@@ -13,7 +13,11 @@
         "height": 280
       },
       "config": {
-        "showContactSection": true
+        "showContactSection": true,
+        "showTimezone": true,
+        "showAchievements": true,
+        "animationType": "scan-lines",
+        "animationPreviewKey": 1
       },
       "locked": false,
       "visible": true,
@@ -38,7 +42,12 @@
         "showRepoForks": true,
         "showRepoUpdated": true,
         "hideBorder": true,
-        "hideDecorations": true
+        "hideDecorations": true,
+        "selectedRepos": [
+          "VaultDrop",
+          "SPHERE-x",
+          "birthday_surprise"
+        ]
       },
       "locked": false,
       "visible": true,
@@ -79,13 +88,15 @@
       },
       "size": {
         "width": 392,
-        "height": 160
+        "height": 312
       },
       "config": {
         "hideDecorations": true,
         "hideBorder": true,
         "hideLangsArr": [],
-        "hideLangs": ""
+        "hideLangs": "",
+        "langsCount": 8,
+        "langsLayout": "donut"
       },
       "locked": false,
       "visible": true,
@@ -11725,7 +11736,7 @@
   "templateId": "native_advanced",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798392535902_jjhdp",
-    "updatedAt": "2026-12-27T17:28:57.943Z"
+    "revision": "rev_1798392855587_i7t4f",
+    "updatedAt": "2026-12-27T17:34:19.624Z"
   }
 }
